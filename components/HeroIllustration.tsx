@@ -9,7 +9,7 @@ export function HeroIllustration() {
     <div className="relative mx-auto w-full max-w-2xl">
       <Image
         src={heroImage}
-        alt="Project milestones, staffing insights, and technology dashboards on a connected circuit-style background"
+        alt="Team around a browser with search, SEO, content marketing, and social growth — transparent illustration"
         className="h-auto w-full select-none"
         priority
         sizes="(max-width: 1024px) 100vw, 672px"
