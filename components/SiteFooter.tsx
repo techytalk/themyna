@@ -40,7 +40,11 @@ export function SiteFooter() {
                     <circle cx="12" cy="10" r="2.5" />
                   </svg>
                 </span>
-                <span>Your street, city, and postal code — replace with your real address.</span>
+                <span>
+                  Myna Solutions Inc
+                  <br />
+                  16192 Coastal Highway, Lewes, DE 19958
+                </span>
               </li>
               <li className="flex gap-3">
                 <span className="shrink-0" aria-hidden>
@@ -49,8 +53,8 @@ export function SiteFooter() {
                     <path d="M3 7l9 6 9-6" />
                   </svg>
                 </span>
-                <a href="mailto:hello@themyna.com" className="hover:text-myna-gold">
-                  hello@themyna.com
+                <a href="mailto:Hr@themyna.com" className="hover:text-myna-gold">
+                  Hr@themyna.com
                 </a>
               </li>
             </ul>
@@ -116,8 +120,8 @@ export function SiteFooter() {
                   <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.44 12.44 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.44 12.44 0 002.81.7A2 2 0 0122 16.92z" />
                 </svg>
               </span>
-              <a href="tel:+10000000000" className="hover:text-myna-gold">
-                +1 (000) 000-0000
+              <a href="tel:+14706605571" className="hover:text-myna-gold">
+                +1 (470) 660-5571
               </a>
             </p>
           </div>
